@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<!--
+HTML & CSS Reference Guide with Examples
+Author: Barzin Vazifedoost
+Created: January 2026
+This is a comprehensive template with HTML elements and CSS styling examples.
+Comments explain what each element does and how to use them.
+-->
+
+<html lang="en">
+
+<head>
+    <!-- Meta tags for character encoding and viewport settings -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="HTML and CSS Reference Guide with Examples">
+    <title>HTML & CSS Reference Guide</title>
+
+    <!-- ==================== CSS STYLING ==================== -->
+    <style>
+        /* ===== GENERAL BODY STYLES ===== */
+        /* body: The main container for all visible page content */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            line-height: 1.6;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        /* ===== HEADING STYLES ===== */
+        /* h1-h6: Hierarchical headings for organizing content */
+        /* Example: <h1>Main Title</h1> */
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            margin-top: 30px;
+        }
+
+        h2 {
+            color: #34495e;
+            margin-top: 25px;
+            border-left: 4px solid #3498db;
+            padding-left: 10px;
+        }
+
+        h3 {
+            color: #555;
+        }
+
+        /* ===== PARAGRAPH STYLES ===== */
+        /* p: Text blocks for body content */
+        /* Example: <p>This is a paragraph of text.</p> */
+        p {
+            font-size: 16px;
+            margin-bottom: 15px;
+            line-height: 1.8;
+        }
+
+        /* ===== LIST STYLES ===== */
+        /* ul: Unordered list (bullet points) */
+        /* Example: <ul><li>Item 1</li><li>Item 2</li></ul> */
+        ul {
+            margin-left: 20px;
+            list-style-type: disc;
+        }
+
+        /* ol: Ordered list (numbered) */
+        /* Example: <ol><li>First</li><li>Second</li></ol> */
+        ol {
+            margin-left: 20px;
+            list-style-type: decimal;
+        }
+
+        /* li: List item (used inside ul or ol) */
+        li {
+            margin-bottom: 8px;
+        }
+
+        /* ===== TEXT FORMATTING STYLES ===== */
+        /* strong: Bold text for emphasis */
+        /* Example: <strong>Important text</strong> */
+        strong {
+            font-weight: bold;
+            color: #e74c3c;
+        }
+
+        /* em: Italic text for emphasis */
+        /* Example: <em>This is emphasized</em> */
+        em {
+            font-style: italic;
+            color: #9b59b6;
+        }
+
+        /* u: Underlined text */
+        /* Example: <u>Underlined text</u> */
+        u {
+            text-decoration: underline;
+            color: #16a085;
+        }
+
+        /* mark: Highlighted/marked text */
+        /* Example: <mark>Highlighted text</mark> */
+        mark {
+            background-color: #f1c40f;
+            padding: 2px 6px;
+        }
+
+        /* code: Inline code formatting */
+        /* Example: <code>var x = 5;</code> */
+        code {
+            background-color: #2c3e50;
+            color: #ecf0f1;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+        }
+
+        /* small: Smaller text */
+        /* Example: <small>Fine print</small> */
+        small {
+            font-size: 12px;
+            color: #7f8c8d;
+        }
+
+        /* ===== DIVISION & CONTAINER STYLES ===== */
+        /* div: Block-level container for grouping elements */
+        /* Example: <div>Content goes here</div> */
+        div {
+            background-color: #fff;
+            padding: 15px;
+            margin-top: 20px;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        /* span: Inline container (doesn't create line breaks) */
+        /* Example: This is <span style="color:red;">colored text</span> */
+        .example-span {
+            background-color: #e8f4f8;
+            padding: 2px 4px;
+        }
+
+        /* ===== LINK STYLES ===== */
+        /* a: Hyperlinks */
+        /* Example: <a href="url">Link text</a> */
+        a {
+            color: #3498db;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: all 0.3s ease;
+        }
+
+        a:hover {
+            color: #2980b9;
+            border-bottom: 1px solid #2980b9;
+        }
+
+        a:visited {
+            color: #8e44ad;
+        }
+
+        /* ===== IMAGE STYLES ===== */
+        /* img: Embedded images */
+        /* Example: <img src="path/to/image.png" alt="Description"> */
+        img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            margin: 10px 0;
+        }
+
+        /* ===== BUTTON STYLES ===== */
+        /* button: Clickable buttons */
+        /* Example: <button>Click me</button> */
+        button {
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            transition: background-color 0.3s ease;
+        }
+
+        button:hover {
+            background-color: #2980b9;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        /* ===== INPUT STYLES ===== */
+        /* input: Text fields and form inputs */
+        /* Example: <input type="text" placeholder="Enter text"> */
+        input {
+            padding: 10px;
+            border: 1px solid #bdc3c7;
+            border-radius: 4px;
+            font-size: 14px;
+            width: 100%;
+            max-width: 300px;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+        }
+
+        /* ===== TABLE STYLES ===== */
+        /* table: Data tables */
+        /* Example: <table><tr><td>Data</td></tr></table> */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        /* tr: Table row */
+        tr {
+            border-bottom: 1px solid #bdc3c7;
+        }
+
+        /* th: Table header cell */
+        th {
+            background-color: #34495e;
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        /* td: Table data cell */
+        td {
+            padding: 10px;
+        }
+
+        tr:hover {
+            background-color: #ecf0f1;
+        }
+
+        /* ===== FORM STYLES ===== */
+        /* form: Container for form elements */
+        /* Example: <form><input/><button>Submit</button></form> */
+        form {
+            background-color: #ecf0f1;
+            padding: 20px;
+            border-radius: 5px;
+            margin-top: 15px;
+        }
+
+        /* label: Labels for form inputs */
+        /* Example: <label for="name">Name:</label> */
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        /* ===== CLASS & ID STYLES ===== */
+        /* .class-name: Classes are reusable (use with class="") */
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* #id-name: IDs are unique (use with id="") */
+        #main-content {
+            padding: 20px;
+            background-color: white;
+        }
+
+        /* ===== SPECIAL ELEMENTS ===== */
+        /* blockquote: Long quotes or cited text */
+        blockquote {
+            border-left: 4px solid #3498db;
+            padding-left: 15px;
+            margin-left: 0;
+            color: #7f8c8d;
+            font-style: italic;
+        }
+
+        /* hr: Horizontal rule/divider */
+        /* Example: <hr> */
+        hr {
+            border: none;
+            border-top: 2px solid #bdc3c7;
+            margin: 30px 0;
+        }
+
+        /* ===== RESPONSIVE DESIGN ===== */
+        /* @media: Styles for different screen sizes */
+        /* Example: Tablets and smaller */
+        @media (max-width: 768px) {
+            body {
+                margin: 10px;
+                padding: 10px;
+            }
+            h1 {
+                font-size: 24px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+    <!-- ==================== HTML CONTENT EXAMPLES ==================== -->
+
+    <h1>HTML & CSS Reference Guide</h1>
+    <p><em>A comprehensive guide with definitions and examples</em></p>
+    <hr>
+
+    <!-- ===== TEXT ELEMENTS SECTION ===== -->
+    <h2>Text & Content Elements</h2>
+
+    <h3>Paragraphs</h3>
+    <p>This is a paragraph. Paragraphs are used for body text content. They automatically add spacing above and below.</p>
+    <p>You can have multiple paragraphs. Each <code>&lt;p&gt;</code> tag creates a new paragraph.</p>
+
+    <h3>Headings</h3>
+    <p><strong>Definition:</strong> Headings organize content hierarchically from h1 (most important) to h6 (least important).</p>
+    <p><strong>Example:</strong></p>
+    <div>
+        <code>&lt;h1&gt;Main Title&lt;/h1&gt;</code><br>
+        <code>&lt;h2&gt;Section Title&lt;/h2&gt;</code><br>
+        <code>&lt;h3&gt;Subsection&lt;/h3&gt;</code>
+    </div>
+
+    <h3>Text Formatting</h3>
+    <p><strong>Definition:</strong> Inline text formatting elements emphasize specific words or phrases.</p>
+    <ul>
+        <li><strong>Bold text:</strong> Use <code>&lt;strong&gt;</code> or <code>&lt;b&gt;</code> to make text bold</li>
+        <li><em>Italic text:</em> Use <code>&lt;em&gt;</code> or <code>&lt;i&gt;</code> to make text italic</li>
+        <li><u>Underlined text:</u> Use <code>&lt;u&gt;</code> to underline text</li>
+        <li><mark>Highlighted text:</mark> Use <code>&lt;mark&gt;</code> to highlight text</li>
+        <li><code>Code:</code> Use <code>&lt;code&gt;</code> for inline code formatting</li>
+        <li><small>Small text:</small> Use <code>&lt;small&gt;</code> for smaller text</li>
+    </ul>
+
+    <!-- ===== LIST ELEMENTS SECTION ===== -->
+    <h2>Lists</h2>
+
+    <h3>Unordered List (Bullet Points)</h3>
+    <p><strong>Definition:</strong> Lists with <code>&lt;ul&gt;</code> don't have a specific order. Each item uses <code>&lt;li&gt;</code>.</p>
+    <p><strong>Example:</strong></p>
+    <ul>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item</li>
+        <li>Nested example:
+            <ul>
+                <li>Nested item 1</li>
+                <li>Nested item 2</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>Ordered List (Numbered)</h3>
+    <p><strong>Definition:</strong> Lists with <code>&lt;ol&gt;</code> display items in a specific order with numbers.</p>
+    <p><strong>Example:</strong></p>
+    <ol>
+        <li>First step</li>
+        <li>Second step</li>
+        <li>Third step</li>
+        <li>Final step</li>
+    </ol>
+
+    <!-- ===== CONTAINERS SECTION ===== -->
+    <h2>Containers</h2>
+
+    <h3>Div (Division)</h3>
+    <p><strong>Definition:</strong> A <code>&lt;div&gt;</code> is a block-level container for grouping content. It takes up the full width available.</p>
+    <div>
+        <strong>This is content inside a div container.</strong>
+        <p>Divs are useful for:</p>
+        <ul>
+            <li>Grouping related elements</li>
+            <li>Applying CSS styles to multiple elements</li>
+            <li>Creating layout structures</li>
+        </ul>
+    </div>
+
+    <h3>Span</h3>
+    <p><strong>Definition:</strong> A <code>&lt;span&gt;</code> is an inline container that doesn't create line breaks.</p>
+    <p>This is normal text with <span class="example-span">highlighted span content</span> inside it.</p>
+
+    <!-- ===== LINKS & IMAGES SECTION ===== -->
+    <h2>Links & Media</h2>
+
+    <h3>Links (Anchors)</h3>
+    <p><strong>Definition:</strong> The <code>&lt;a&gt;</code> tag creates hyperlinks. Use the <code>href</code> attribute to specify the destination.</p>
+    <p><strong>Examples:</strong></p>
+    <ul>
+        <li><a href="https://www.google.com/" target="_blank">External link (opens in new tab)</a></li>
+        <li><a href="#section-1">Internal link (jumps to section)</a></li>
+        <li><a href="mailto:email@example.com">Email link</a></li>
+    </ul>
+
+    <h3>Images</h3>
+    <p><strong>Definition:</strong> The <code>&lt;img&gt;</code> tag embeds images. The <code>src</code> attribute specifies the file path, and <code>alt</code> provides text for accessibility.</p>
+    <p><strong>Syntax:</strong> <code>&lt;img src="path/to/image.png" alt="Description"&gt;</code></p>
+    <p><strong>Example:</strong></p>
+    <img src="images/bird.png" alt="A bird">
+
+    <!-- ===== FORMS SECTION ===== -->
+    <h2>Forms & Input Elements</h2>
+
+    <h3>Form Basics</h3>
+    <p><strong>Definition:</strong> Forms collect user input. They use <code>&lt;form&gt;</code>, <code>&lt;input&gt;</code>, <code>&lt;label&gt;</code>, and <code>&lt;button&gt;</code> elements.</p>
+
+    <form>
+        <label for="username">Username:</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username">
+
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" placeholder="Enter your email">
+
+        <br><br>
+
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password">
+
+        <br><br>
+
+        <label for="message">Message:</label>
+        <textarea style="padding: 10px; border: 1px solid #bdc3c7; border-radius: 4px; width: 100%; max-width: 300px;" 
+                  id="message" rows="4" placeholder="Enter your message"></textarea>
+
+        <br><br>
+
+        <label>
+            <input type="checkbox"> Remember me
+        </label>
+
+        <br><br>
+
+        <button type="submit">Submit Form</button>
+        <button type="reset">Reset Form</button>
+    </form>
+
+    <h3>Input Types</h3>
+    <p><strong>Definition:</strong> Different input types for different purposes:</p>
+    <ul>
+        <li><code>&lt;input type="text"&gt;</code> - Single line text</li>
+        <li><code>&lt;input type="password"&gt;</code> - Hidden password text</li>
+        <li><code>&lt;input type="email"&gt;</code> - Email validation</li>
+        <li><code>&lt;input type="number"&gt;</code> - Numeric input</li>
+        <li><code>&lt;input type="date"&gt;</code> - Date picker</li>
+        <li><code>&lt;input type="checkbox"&gt;</code> - Multiple selection</li>
+        <li><code>&lt;input type="radio"&gt;</code> - Single selection</li>
+        <li><code>&lt;textarea&gt;</code> - Multi-line text</li>
+    </ul>
+
+    <!-- ===== TABLES SECTION ===== -->
+    <h2>Tables</h2>
+
+    <p><strong>Definition:</strong> Tables organize data in rows and columns using <code>&lt;table&gt;</code>, <code>&lt;tr&gt;</code>, <code>&lt;th&gt;</code>, and <code>&lt;td&gt;</code> tags.</p>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>City</th>
+        </tr>
+        <tr>
+            <td>John Doe</td>
+            <td>john@example.com</td>
+            <td>New York</td>
+        </tr>
+        <tr>
+            <td>Jane Smith</td>
+            <td>jane@example.com</td>
+            <td>Los Angeles</td>
+        </tr>
+        <tr>
+            <td>Bob Johnson</td>
+            <td>bob@example.com</td>
+            <td>Chicago</td>
+        </tr>
+    </table>
+
+    <!-- ===== SEMANTIC ELEMENTS SECTION ===== -->
+    <h2>Semantic & Special Elements</h2>
+
+    <h3>Blockquote</h3>
+    <p><strong>Definition:</strong> The <code>&lt;blockquote&gt;</code> tag is used for long quotes or cited text.</p>
+    <blockquote>
+        "The only way to do great work is to love what you do." — Steve Jobs
+    </blockquote>
+
+    <h3>Horizontal Rule</h3>
+    <p><strong>Definition:</strong> The <code>&lt;hr&gt;</code> tag creates a horizontal divider line.</p>
+    <hr>
+
+    <h3>Line Break</h3>
+    <p><strong>Definition:</strong> The <code>&lt;br&gt;</code> tag creates a line break within text.<br>Like this one.</p>
+
+    <!-- ===== CSS CONCEPTS SECTION ===== -->
+    <h2>CSS Concepts</h2>
+
+    <h3>Classes vs IDs</h3>
+    <p><strong>Classes:</strong> Reusable styles applied with <code>class="name"</code>. Multiple elements can share the same class.</p>
+    <p><code>.className { color: blue; }</code></p>
+    
+    <p><strong>IDs:</strong> Unique identifier applied with <code>id="name"</code>. Each ID should be used only once per page.</p>
+    <p><code>#idName { color: red; }</code></p>
+
+    <h3>CSS Selectors</h3>
+    <p><strong>Element Selector:</strong> <code>p { }</code> - Targets all &lt;p&gt; tags</p>
+    <p><strong>Class Selector:</strong> <code>.intro { }</code> - Targets elements with class="intro"</p>
+    <p><strong>ID Selector:</strong> <code>#header { }</code> - Targets element with id="header"</p>
+    <p><strong>Descendant Selector:</strong> <code>div p { }</code> - Targets &lt;p&gt; inside &lt;div&gt;</p>
+    <p><strong>Attribute Selector:</strong> <code>input[type="text"] { }</code> - Targets specific input types</p>
+
+    <h3>CSS Properties (Common)</h3>
+    <ul>
+        <li><code>color:</code> Text color</li>
+        <li><code>background-color:</code> Background color</li>
+        <li><code>font-size:</code> Size of text (px, em, rem)</li>
+        <li><code>font-family:</code> Font type (Arial, Verdana, etc.)</li>
+        <li><code>padding:</code> Space inside element</li>
+        <li><code>margin:</code> Space outside element</li>
+        <li><code>border:</code> Element border</li>
+        <li><code>width:</code> Element width</li>
+        <li><code>height:</code> Element height</li>
+        <li><code>display:</code> How element is displayed (block, inline, flex, grid)</li>
+        <li><code>text-align:</code> Align text (left, center, right, justify)</li>
+        <li><code>transition:</code> Smooth animation effect</li>
+    </ul>
+
+    <h3>Box Model</h3>
+    <p><strong>Definition:</strong> Every element has a box model with four layers (outside to inside):</p>
+    <ol>
+        <li><strong>Margin:</strong> Space outside the border</li>
+        <li><strong>Border:</strong> Line around the element</li>
+        <li><strong>Padding:</strong> Space inside the border</li>
+        <li><strong>Content:</strong> The actual content</li>
+    </ol>
+
+    <h3>Pseudo-classes</h3>
+    <p><strong>Definition:</strong> Special states or interactions with elements.</p>
+    <ul>
+        <li><code>:hover</code> - When user hovers over element</li>
+        <li><code>:active</code> - When element is clicked</li>
+        <li><code>:focus</code> - When element receives focus (keyboard/click)</li>
+        <li><code>:visited</code> - For links that have been visited</li>
+        <li><code>:first-child</code> - First child element</li>
+        <li><code>:last-child</code> - Last child element</li>
+    </ul>
+
+    <h2 id="section-1">Complete HTML Template Example</h2>
+    <p>Here's a minimal but complete HTML document structure:</p>
+    <div>
+        <code style="display: block; padding: 10px; overflow-x: auto;">
+&lt;!DOCTYPE html&gt;<br>
+&lt;html lang="en"&gt;<br>
+&lt;head&gt;<br>
+&nbsp;&nbsp;&lt;meta charset="utf-8"&gt;<br>
+&nbsp;&nbsp;&lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;<br>
+&nbsp;&nbsp;&lt;title&gt;Page Title&lt;/title&gt;<br>
+&nbsp;&nbsp;&lt;style&gt;<br>
+&nbsp;&nbsp;&nbsp;&nbsp;/* CSS goes here */<br>
+&nbsp;&nbsp;&lt;/style&gt;<br>
+&lt;/head&gt;<br>
+&lt;body&gt;<br>
+&nbsp;&nbsp;&lt;h1&gt;Welcome&lt;/h1&gt;<br>
+&nbsp;&nbsp;&lt;p&gt;Page content goes here&lt;/p&gt;<br>
+&lt;/body&gt;<br>
+&lt;/html&gt;
+        </code>
+    </div>
+
+    <hr>
+    <p style="text-align: center; color: #7f8c8d;">
+        <small>HTML & CSS Reference Guide | Created January 2026</small>
+    </p>
+
+</body>
+
+</html>
